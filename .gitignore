@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vite-temp/
+*.tsbuildinfo
+.DS_Store
+.agents/
+.agents/
+ORIGINAL_REQUEST.md
